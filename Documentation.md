@@ -40,7 +40,7 @@ Returns:
 
 ## GET /dispatches/:nation
 
-Returns header information about all active managed dispatches.
+Returns header information about all active managed dispatches from a specified nation.
 
 Returns:
 ```
