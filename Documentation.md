@@ -1,6 +1,4 @@
-# Eurocore 
-
-**Eurocore** is a web API (Application Programming Interface) designed to manage shared resources on the browser game [NationStates](https://www.nationstates.net). The API currently has endpoints for managing dispatches and sending telegrams, but will be extended to allow for posting on a region's Regional Message Board (RMB), as well as monitoring of a region's World Assembly (WA) population. 
+Welcome to the eurocore documentation!
 
 A colon before a segment of an endpoint indicates that that segment is a variable. An asterisk next to an endpoint indicates that that endpoint requires authentication. Examples of the request body and return type will be shown where applicable.
 
@@ -86,7 +84,7 @@ Request Body:
 ```
 {
   "title": "New Dispatch Title",
-  "text": "This dispatch text ha been modified.",
+  "text": "This dispatch text has been modified.",
   "category": 3,
   "subcategory": 315
 }
