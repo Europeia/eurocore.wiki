@@ -78,7 +78,7 @@ Returns:
 }
 ```
 
-## PUT \dispatch\:id \*
+## PUT /dispatch/:id \*
 
 Request Body:
 ```
@@ -100,7 +100,7 @@ Returns:
 }
 ```
 
-## DELETE \dispatch\:id \*
+## DELETE /dispatch/:id \*
 
 Deletes an existing dispatch.
 
