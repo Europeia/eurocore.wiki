@@ -2,8 +2,8 @@ Welcome to the eurocore documentation!
 
 A colon before a segment of an endpoint indicates that that segment is a variable. An asterisk next to an endpoint indicates that that endpoint requires authentication. Examples of the request body and return type will be shown where applicable.
 
-## Dispatches
-### GET /dispatch/:id
+# Dispatches
+## GET /dispatch/:id
 
 Returns information about a specific managed dispatch. 
 
@@ -20,7 +20,7 @@ Returns:
 }
 ```
 
-### GET /dispatches
+## GET /dispatches
 
 Returns header information about all active managed dispatches.
 
@@ -38,7 +38,7 @@ Returns:
 ]
 ```
 
-### GET /dispatches/:nation
+## GET /dispatches/:nation
 
 Returns header information about all active managed dispatches.
 
@@ -55,7 +55,7 @@ Returns:
   }
 ]
 ```
-### \* POST /dispatch
+## \* POST /dispatch
 
 Request Body:
 ```
@@ -78,7 +78,7 @@ Returns:
 }
 ```
 
-### \* PUT \dispatch\:id
+## \* PUT \dispatch\:id
 
 Request Body:
 ```
@@ -100,7 +100,7 @@ Returns:
 }
 ```
 
-### \* DELETE \dispatch\:id
+## \* DELETE \dispatch\:id
 
 Deletes an existing dispatch.
 
@@ -112,8 +112,8 @@ Returns:
 }
 ```
 
-## Telegrams
+# Telegrams
 - To be written.
 
-## User Management
+# User Management
 - To be written.
